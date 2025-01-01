@@ -20,7 +20,8 @@
 3. （可选）导入旧版 FHLC 的设置。
 4. 点击 `安装` 按钮。
 
-<img src="Installation.assets/install_1.png" alt="install_1">
+
+![install_1](Installation.assets/install_1.png)
 
 等待 FHLC 启动。
 
