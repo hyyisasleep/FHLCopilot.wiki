@@ -49,6 +49,7 @@
 
 如果你使用的是蓝叠模拟器或雷电模拟器，你还需要在模拟器设置中打开 ADB。
 
+![BlueStacks_ADB.png](https://github.com/LmeSzinc/StarRailCopilot/wiki/Installation_cn.assets/BlueStacks_ADB.png)
 <img src="Installation_cn.assets/BlueStacks_ADB.png" alt="BlueStacks_ADB" height="360" />
 
 > **我的游戏在下载资源过程中会闪退**
