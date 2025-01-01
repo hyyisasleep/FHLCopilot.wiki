@@ -22,13 +22,13 @@
 4. 点击 `安装` 按钮。
 
 
-![install_1](https://github.com/hyyisasleep/FHLCopilot/wiki/Installation.assets/install_1.png)
+<img src="Installation.assets/install_1.png" alt="install_1" height="360">
 
 等待 FHLC 启动。
 
 > 如果你在这一步中遇到问题，请完整截图并在 Issue 或者 QQ 群上报给开发者。
 
-<img src="Installation.assets/install_2.png" alt="install_2">
+<img src="Installation.assets/install_2.png" alt="install_2" height="360">
 
 ## 开始使用FHLC
 
