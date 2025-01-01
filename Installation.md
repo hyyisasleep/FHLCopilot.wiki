@@ -1,7 +1,8 @@
-# 自动安装教程
+
 
 > **以下内容引用自** [StarRailCopilot安装教程](https://github.com/LmeSzinc/StarRailCopilot/wiki/Installation_cn)，仅做了小幅度描述适配改动
 
+# 自动安装教程
 
 自动安装包仅适用于 Windows 系统，Mac OS 和 Linux 系统下的安装需要按照手动安装教程进行。
 
@@ -21,7 +22,7 @@
 4. 点击 `安装` 按钮。
 
 
-![install_1](Installation.assets/install_1.png)
+![install_1](https://github.com/hyyisasleep/FHLCopilot/wiki/Installation.assets/install_1.png)
 
 等待 FHLC 启动。
 
